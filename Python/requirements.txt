@@ -1,0 +1,4 @@
+# Gestão de Tarefas
+PyQt5>=5.15.0
+# plyer>=2.1.0  # Opcional: para notificações do sistema
+
